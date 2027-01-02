@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Practice</title>
+<link rel="stylesheet" href="portal.css">
+</head>
+<body>
+<main id="app" class="wrap">
+  <header id="pass" class="pass" aria-live="polite"></header>
+  <section id="cards" class="cards" aria-label="Today's practice"></section>
+  <nav id="links" class="links" aria-label="Sites">
+    <a href="#cards" id="link-daily" class="link">Daily practice</a>
+    <a href="https://stayyule.github.io/Math-Practice/" class="link">Math lessons</a>
+    <a href="https://stayyule.github.io/Phonics-Practice/" class="link">Phonics</a>
+    <a href="https://stayyule.github.io/Piano-Practice/" class="link">Piano</a>
+  </nav>
+  <section id="stats" class="info" aria-label="My weeks"></section>
+  <section id="rules" class="info" aria-label="Rules"></section>
+  <footer class="foot"><button id="parent-btn" class="tiny" type="button">Parent</button></footer>
+  <section id="parent" class="parent" hidden></section>
+</main>
+<script src="practice-log.js"></script>
+<script src="pass-config.js"></script>
+<script src="pass-rules.js"></script>
+<script src="cards.js"></script>
+<script src="portal.js"></script>
+</body>
+</html>
